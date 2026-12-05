@@ -7,4 +7,8 @@
     padding: 0.5rem 1rem;
     box-sizing: border-box;
     background-color: beige;
+    
+    --bottom-border-var: 25px;
+    border-bottom-left-radius: var(--bottom-border-var);
+    border-bottom-right-radius: var(--bottom-border-var);
 }

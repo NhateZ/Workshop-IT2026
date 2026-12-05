@@ -7,13 +7,18 @@
 }
 
 input {
-    height: 30%;
+    height: 70%;
     width: 80%;
     border-width: 0px;
     border: none;
     background: none;
 }
+input::placeholder {
+    color: white;
+    opacity: 1;
+}
 
 img {
-    height: 70%;
+    width: 2.5rem;
+    height: 2.5rem;
 }

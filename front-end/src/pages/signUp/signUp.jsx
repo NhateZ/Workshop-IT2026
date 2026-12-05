@@ -4,6 +4,8 @@ import Navbar from '../../../components/navbar/navbar';
 
 import nameImage from '../../assets/Profile_Image.svg'
 import phoneImage from '../../assets/Phone_Image.svg'
+import emailImage from '../../assets/Email_Image.svg'
+import passwordImage from '../../assets/Password_Image.svg'
 
 import { useState } from 'react';
 
@@ -19,9 +21,12 @@ export default function SignUpPage() {
       <div className="signup-container">
         
         <div className="inputs-wrapper">
-          <InputBox text={'full name'} image={nameImage} setter={setRememberName} />
-          <InputBox text={'phone number'} image={phoneImage} setter={setRememberPhone} />
-        
+          <InputBox text={'Full name'} image={nameImage} setter={setRememberName} />
+          <InputBox text={'Telephone'} image={phoneImage} setter={setRememberPhone} />
+          <InputBox text={'E-mail'} image={emailImage} />
+          <InputBox text={'Password'} image={passwordImage} />
+          <InputBox text={'Confirm Password'} image={passwordImage} />
+          
         </div>
       </div>
     </div>
