@@ -1,3 +1,6 @@
+:root {
+  font-family: Montserrat;
+}
 .container {
   height: 100%;
   display: flex;

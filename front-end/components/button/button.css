@@ -1,0 +1,22 @@
+.button-container {
+    height: 3.5rem;
+    min-width: 13rem;
+    padding-inline: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    align-self: center;
+    color: aliceblue;
+}
+
+.navbar-container {
+    height: 2.5rem;
+    min-width: 10rem;
+    padding-inline: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    color: aliceblue;
+}

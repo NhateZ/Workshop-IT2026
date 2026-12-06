@@ -12,3 +12,22 @@
     border-bottom-left-radius: var(--bottom-border-var);
     border-bottom-right-radius: var(--bottom-border-var);
 }
+.button-wrapper {
+    width: 30%;
+    height: 75%;
+    max-height: 5vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    justify-self: right;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.logo-wrapper {
+    color: sienna;
+    font-size: 2rem;
+}
+img {
+    width: 2.5rem;
+    height: 2.5rem;
+}

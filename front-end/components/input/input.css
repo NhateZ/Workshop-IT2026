@@ -14,7 +14,7 @@ input {
     background: none;
 }
 input::placeholder {
-    color: white;
+    color: aliceblue;
     opacity: 1;
 }
 
