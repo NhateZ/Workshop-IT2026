@@ -3,25 +3,26 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-height: 4.5rem;
+    min-height: 3.5rem;
+    max-height: 4rem;
     padding: 0.5rem 1rem;
     box-sizing: border-box;
     background-color: beige;
-    
+    margin-bottom: 3.2vh;
     --bottom-border-var: 25px;
     border-bottom-left-radius: var(--bottom-border-var);
     border-bottom-right-radius: var(--bottom-border-var);
 }
 .button-wrapper {
     width: 30%;
-    height: 75%;
+    height: 10%;
     max-height: 5vh;
     display: flex;
     flex-direction: row;
     justify-content: right;
     justify-self: right;
     align-items: center;
-    margin-bottom: 1rem;
+    margin-bottom: 2.3rem;
 }
 .logo-wrapper {
     color: sienna;

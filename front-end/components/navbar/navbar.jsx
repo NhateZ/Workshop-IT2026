@@ -8,8 +8,8 @@ export default function Navbar() {
         <div className="navbar-wrapper">
             <div className="logo-wrapper">Vlog<img src={logoImage}/></div>
             <div className="button-wrapper">
-                <Button text={'Login'} />
-                <Button text={'Register'} />
+                <Button text={'Login'} styleType={'navbar-container'} />
+                <Button text={'Register'} styleType={'navbar-container'} />
 
             </div>
         </div>
